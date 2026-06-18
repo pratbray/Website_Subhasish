@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Subhasish Nayak | Portfolio</title>
+<style>
+  * { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+  }
+  
+  body { 
+    background: #fcfbfa; /* Soft off-white minimalist background */
+    color: #4b5563; 
+  }
+  
+  /* Pastel gradient hero section */
+  header { 
+    height: 100vh; 
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center;
+    background: linear-gradient(135deg, #fdfbfb 0%, #e2ebf0 100%); 
+    text-align: center;
+    padding: 0 20px;
+  }
+  
+  h1 { 
+    font-size: 3.5rem; 
+    color: #1f2937; 
+    margin-bottom: 10px;
+  }
+  
+  h1 span { 
+    color: #8da4d0; /* Muted pastel blue accent */
+  }
+  
+  h3 {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #6b7280;
+    margin-bottom: 20px;
+  }
+  
+  p { 
+    max-width: 700px; 
+    line-height: 1.8; 
+  }
+
+  .contact-info {
+    margin-top: 15px;
+    font-size: 0.95rem;
+    color: #4b5563;
+    background: rgba(255, 255, 255, 0.6);
+    padding: 10px 20px;
+    border-radius: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+  }
+  
+  .btn { 
+    margin-top: 30px; 
+    padding: 12px 28px; 
+    background: #8da4d0; 
+    color: #fff;
+    text-decoration: none; 
+    border-radius: 30px; 
+    font-weight: 600;
+    transition: 0.3s; 
+    box-shadow: 0 4px 6px rgba(141, 164, 208, 0.3);
+  }
+  
+  .btn:hover { 
+    background: #7a91bf; 
+    transform: translateY(-2px);
+  }
+  
+  section { 
+    padding: 80px 10%; 
+    display: flex;
+    flex-direction: column;
+    gap: 40px; 
+  }
+  
+  .about-text {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  
+  .about-text h2 {
+    color: #1f2937;
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+  }
+  
+  .cards { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+    gap: 25px; 
+    margin-top: 20px;
+  }
+  
+  .card { 
+    background: #ffffff; 
+    padding: 30px; 
+    border-radius: 16px; 
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03); 
+    transition: 0.3s; 
+    border-top: 5px solid transparent;
+  }
+  
+  /* Pastel accents for individual cards */
+  .card.education { border-top-color: #ffb3ba; } /* Pastel Pink */
+  .card.experience { border-top-color: #bae1ff; } /* Pastel Blue */
+  .card.hobbies { border-top-color: #baffc9; } /* Pastel Green */
+  .card.skills { border-top-color: #fdfd96; } /* Pastel Yellow */
+  
+  .card:hover { 
+    transform: translateY(-8px); 
+    box-shadow: 0 10px 25px rgba(0,0,0,0.06); 
+  }
+  
+  .card h3 { 
+    color: #1f2937; 
+    margin-bottom: 15px; 
+    font-size: 1.3rem; 
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  footer { 
+    text-align: center; 
+    padding: 30px; 
+    background: #f3f4f6; 
+    color: #9ca3af; 
+    font-size: 0.9rem; 
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Hi, I'm <span>Subhasish</span></h1>
+  <h3>MBA Candidate • XIM University</h3>
+  <p>Originally from Berhampur, Odisha, I am a business management student with a keen interest in marketing strategy, project management, and telling impactful stories.</p>
+  
+  <div class="contact-info">
+    📞 9348704328 &nbsp;|&nbsp; ✉️ nsubhasish990@gmail.com
+  </div>
+
+  <a href="#about" class="btn">Explore My Journey ↓</a>
+</header>
+
+<section id="about">
+  <div class="about-text">
+    <h2>About Me</h2>
+    <p>Welcome to my portfolio! I am currently pursuing an MBA from XIM University, Bhubaneswar. I thrive on blending academic theories with practical execution, bridging the gap between commerce, marketing, and real-world impact. Here is a little more about my journey, what I'm learning, and what I love doing outside the classroom.</p>
+  </div>
+
+  <div class="cards">
+    <div class="card education">
+      <h3>🎓 Background</h3>
+      <p><strong>B.Com (Honours)</strong><br>Khallikote University, Berhampur.<br><br>During my undergraduate studies, I researched and published a comprehensive dissertation report focusing on the marketing strategies of Hindustan Unilever Limited (HUL).</p>
+    </div>
+    
+    <div class="card experience">
+      <h3>💼 Experience</h3>
+      <p><strong>Project Intern</strong><br>Tata Strive<br><br>Following graduation, I interned with Tata Strive. I contributed to the <em>Nano Unicorn</em> project in association with the Odisha Skill Development Authority (OSDA), helping foster impactful grassroots entrepreneurship.</p>
+    </div>
+    
+    <div class="card hobbies">
+      <h3>🍿 Hobbies & Interests</h3>
+      <p>I maintain a keen interest in global politics and current affairs. I am an ardent football fanatic and a proud FC Barcelona supporter.<br><br>As an avid cinephile, my favorite movies include <em>The Wolf of Wall Street</em>, <em>The Social Network</em>, <em>2001: A Space Odyssey</em>, and <em>Children of Men</em>.</p>
+    </div>
+    
+    <div class="card skills">
+      <h3>⚡ Skills</h3>
+      <p>• Marketing Strategy & Research<br>• Policy Analysis & Case Studies<br>• Project Management<br>• Team Collaboration<br>• Continuous Learning & Adaptability</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Designed by Subhasish Nayak • MBA @ XIM University, Bhubaneswar</p>
+</footer>
+
+</body>
+</html>
